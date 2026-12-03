@@ -1,48 +1,55 @@
 # Forensic Intel v2
 
-**Tier-1 browser-local forensic evidence triage tool.**  
-Mobile-friendly · Pure client-side · Nothing leaves the device.
+**Professional Tier-1 browser-local forensic evidence triage tool.**  
+Mobile-first · Pure client-side · Nothing ever leaves the device.
+
+---
+
+## Deploy in 60 seconds (recommended)
+
+1. Open **https://vercel.com/new**
+2. Import the repository `richardmooretcop-sys/forensic-intel-v2`
+3. Leave every setting at the default (Vite is auto-detected)
+4. Click **Deploy**
+
+You will receive a live URL (e.g. `https://forensic-intel-v2-xxxx.vercel.app`).  
+Open that URL on your iPhone → upload files → see full analysis results immediately.
+
+---
 
 ## Features
 
-- **File upload** from Photos / Files / iCloud (or drag-drop on desktop)
-- **Magic-byte** file type detection
-- **Shannon entropy** with per-block chart (Recharts)
-- **String extraction** + classification (URLs, emails, IPs, paths, credentials, base64, hex)
-- **Findings** with severity levels
-- **Hex viewer** with ASCII sidebar (first 4 KB preview)
-- **Case management** via IndexedDB (local only)
-- Optimized for **iPhone** (safe areas, large touch targets, bottom navigation)
+- **Native iPhone file picker** (Photos, Files, iCloud Drive)
+- **Magic-byte signature detection** with confidence levels
+- **Shannon entropy** + rolling entropy chart
+- **Intelligent string extraction** (URLs, IPs, emails, paths, credentials, base64, hex)
+- **Automatic findings** with severity (high / medium / info)
+- **Hex + ASCII viewer** (first 4 KB preview)
+- **Case / evidence management** stored only in IndexedDB
+- Fully responsive with safe-area support and large touch targets
+- 50 MB per-file safety limit for browser stability
 
-## Quick start (local)
+## Privacy & Scope
+
+- All analysis runs entirely in the browser
+- Files are **never uploaded** to any server
+- Evidence lives only in the current browser’s IndexedDB
+- Clear all data at any time from the Case tab
+- This is a **triage tool**, not a full forensic lab or chain-of-custody system
+
+## Local development
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Deploy to Vercel (1–2 minutes)
-
-1. Go to https://vercel.com/new
-2. Import this repository
-3. Leave defaults (Vite is auto-detected)
-4. Click **Deploy**
-
-Open the live URL on your phone and start analyzing.
-
-## Privacy
-
-All analysis happens in the browser. Files are never uploaded to any server.  
-Evidence is stored only in the browser’s IndexedDB and can be cleared at any time.
-
 ## Stack
 
 - React 19 + TypeScript + Vite 6
 - Tailwind CSS 4
-- Recharts (entropy chart)
-- idb (IndexedDB)
-- spark-md5 (hashing)
+- Recharts · idb · spark-md5
 
 ## License
 
-MIT — use freely for personal and professional triage work.
+MIT
